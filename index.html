@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pia Chips — Camilan Tradisional Renyah</title>
+
+  <!--
+  ================================================================
+    FONT — butuh koneksi internet
+    Cormorant Garamond = display font elegan & tradisional
+    Nunito = body font yang ramah dan mudah dibaca
+  ================================================================
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+
+</head>
+<body>
+
+  <!-- ================================================================
+    NAVBAR
+  ================================================================ -->
+  <nav class="navbar">
+    <div class="navbar__brand">
+      <!--
+        GANTI src LOGO NAVBAR:
+        Contoh: src="assets/logo.png"
+      -->
+      <img id="logo-nav" class="navbar__logo" src="assets/logo.png" alt="Pia Chips Logo"
+           onerror="this.style.display='none'"/>
+      <span class="navbar__name">Pia Chips</span>
+    </div>
+
+    <nav class="navbar__links">
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#produk">Produk</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#order">Order</a>
+    </nav>
+
+    <!-- Hamburger untuk mobile -->
+    <div class="hamburger" id="hamburger" onclick="toggleNav()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile navigation dropdown -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#keunggulan" onclick="closeNav()">Keunggulan</a>
+    <a href="#produk" onclick="closeNav()">Produk</a>
+    <a href="#testimoni" onclick="closeNav()">Testimoni</a>
+    <a href="#order" onclick="closeNav()">Order Sekarang</a>
+  </div>
+
+
+  <!-- ================================================================
+    HERO SECTION
+  ================================================================ -->
+  <section class="hero">
+    <div class="hero__circle1"></div>
+    <div class="hero__circle2"></div>
+    <div class="hero__line hero__line--top"></div>
+    <div class="hero__line hero__line--bottom"></div>
+
+    <div class="hero__inner">
+
+      <!-- KOLOM KIRI — teks -->
+      <div class="hero__content">
+
+        <div class="hero__logo-wrap">
+          <!--
+            LOGO KECIL DI HERO — ganti src="assets/logo.png"
+          -->
+          <img id="logo-hero" class="hero__logo" src="assets/logo.png" alt="Pia Chips"
+               onerror="this.outerHTML='<div class=\'logo-placeholder\'>PC</div>'"/>
+        </div>
+
+        <div class="hero__eyebrow">Camilan Tradisional</div>
+
+        <h1 class="hero__title">
+          Renyah di Setiap <span>Gigitan</span>,<br/>
+          Tradisi di Setiap Rasa
+        </h1>
+
+        <p class="hero__desc">
+          Pia Chips hadir dengan 4 varian rasa pilihan — dibuat dari bahan berkualitas,
+          diracik dengan resep turun-temurun, cocok untuk camilan keluarga dan oleh-oleh.
+        </p>
+
+        <div class="hero__buttons">
+          <a href="#produk" class="btn btn--primary">Lihat Produk</a>
+          <a href="#order" class="btn btn--outline">Cara Order</a>
+        </div>
+      </div>
+
+      <!-- KOLOM KANAN — foto produk -->
+      <div class="hero__img-wrap">
+        <div class="hero__img-glow"></div>
+        <div class="hero__img-ring"></div>
+        <div class="hero__img-ring2"></div>
+        <!--
+        ================================================================
+          FOTO PRODUK HERO — taruh di sini
+          Ganti src dengan path foto produk lo
+          Contoh: src="assets/hero-produk.png"
+
+          Kalau fotonya background putih/polos:
+          Tambahkan style="border-radius:50%;" biar keliatan lebih bulat
+
+          Kalau fotonya background transparan (.png):
+          Tidak perlu tambahan apapun, langsung cantik
+
+          Kalau foto belum ada — placeholder emoji akan muncul otomatis
+        ================================================================
+        -->
+        <img
+          id="hero-product"
+          class="hero__product-img"
+          src="assets/hero-produk.png"
+          alt="Pia Chips Produk"
+          onerror="this.outerHTML='<div class=\'hero__img-placeholder\'><span>🍪</span><span>Taruh foto produk<br/>di assets/hero-produk.png</span></div>'"
+        />
+      </div>
+
+    </div><!-- end hero__inner -->
+
+    <div style="line-height:0; margin-bottom:-3px; margin-top: 48px;">
+      <svg viewBox="0 0 1440 56" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="width:100%; display:block;">
+        <path d="M0 56 C480 0 960 0 1440 56 L1440 56 L0 56Z" fill="#FDF8EF"/>
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+    KEUNGGULAN SECTION
+  ================================================================ -->
+  <section class="section" id="keunggulan">
+    <div class="section__header reveal">
+      <div class="section__eyebrow">Kenapa Pia Chips</div>
+      <h2 class="section__title">Dibuat dengan <span>Cinta</span></h2>
+      <p class="section__desc">Setiap kemasan Pia Chips adalah hasil dari proses yang teliti dan bahan-bahan pilihan terbaik.</p>
+    </div>
+
+    <div class="why-grid">
+      <!-- GANTI isi keunggulan sesuai USP usaha -->
+      <div class="why-card reveal">
+        <div class="why-card__icon">🌾</div>
+        <div class="why-card__title">Bahan Alami</div>
+        <div class="why-card__desc">Dibuat dari bahan-bahan alami pilihan tanpa pengawet buatan.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-card__icon">👨‍👩‍👧‍👦</div>
+        <div class="why-card__title">Resep Keluarga</div>
+        <div class="why-card__desc">Resep turun-temurun yang sudah terbukti lezat selama bertahun-tahun.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-card__icon">📦</div>
+        <div class="why-card__title">Kemasan Rapi</div>
+        <div class="why-card__desc">Dikemas dengan higienis, cocok untuk oleh-oleh dan hadiah.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-card__icon">🚚</div>
+        <div class="why-card__title">Kirim ke Seluruh Indonesia</div>
+        <div class="why-card__desc">Tersedia pengiriman ke seluruh Indonesia via ekspedisi terpercaya.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- ================================================================
+    PRODUK SECTION
+  ================================================================ -->
+  <section class="produk-bg" id="produk">
+    <div class="section" style="padding-top: 72px; padding-bottom: 72px; max-width: 1100px; margin: 0 auto;">
+
+      <div class="section__header reveal">
+        <div class="section__eyebrow">Pilihan Rasa</div>
+        <h2 class="section__title">Varian <span>Pia Chips</span></h2>
+        <p class="section__desc">Tersedia 4 varian rasa untuk menemani momen santai kamu.</p>
+      </div>
+
+      <div class="produk-grid">
+
+        <!-- ================== VARIAN 1 — ORIGINAL ================== -->
+        <div class="produk-card reveal">
+          <div class="produk-card__badge" style="background: var(--original);">Original</div>
+          <!--
+            FOTO PRODUK ORIGINAL:
+            Ganti emoji dengan foto asli:
+            <img src="assets/produk/original.jpg" alt="Pia Chips Original"
+                 style="width:100%; height:200px; object-fit:cover;">
+          -->
+          <div class="produk-card__img" style="background: #FDF0D5;">🍪</div>
+          <div class="produk-card__body">
+            <div class="produk-card__varian" style="color: var(--original);">Original</div>
+            <div class="produk-card__nama">Pia Chips Original</div>
+            <!--
+              GANTI deskripsi dan harga sesuai produk asli
+            -->
+            <div class="produk-card__desc">Rasa klasik gurih manis yang bikin nagih. Pilihan sempurna untuk semua kalangan.</div>
+            <div class="produk-card__footer">
+              <div class="produk-card__harga">Rp 25.000 <span>/ pcs</span></div>
+              <!--
+                GANTI nomor WA di link order:
+                Format: https://wa.me/62NOMOR?text=Halo...
+              -->
+              <a href="https://wa.me/6282234642689?text=Halo,%20saya%20mau%20order%20Pia%20Chips%20Original"
+                 class="produk-card__order" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================== VARIAN 2 — KEJU ================== -->
+        <div class="produk-card reveal">
+          <div class="produk-card__badge" style="background: var(--keju); color: #3E1F00;">Keju</div>
+          <!--
+            FOTO PRODUK KEJU:
+            <img src="assets/produk/keju.jpg" alt="Pia Chips Keju"
+                 style="width:100%; height:200px; object-fit:cover;">
+          -->
+          <div class="produk-card__img" style="background: #FFF8E1;">🧀</div>
+          <div class="produk-card__body">
+            <div class="produk-card__varian" style="color: #B8860B;">Keju</div>
+            <div class="produk-card__nama">Pia Chips Keju</div>
+            <div class="produk-card__desc">Perpaduan gurih pia dengan aroma keju yang kaya, bikin ketagihan.</div>
+            <div class="produk-card__footer">
+              <div class="produk-card__harga">Rp 27.000 <span>/ pcs</span></div>
+              <a href="https://wa.me/6282234642689?text=Halo,%20saya%20mau%20order%20Pia%20Chips%20Keju"
+                 class="produk-card__order" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================== VARIAN 3 — MATCHA ================== -->
+        <div class="produk-card reveal">
+          <div class="produk-card__badge" style="background: var(--matcha);">Matcha</div>
+          <!--
+            FOTO PRODUK MATCHA:
+            <img src="assets/produk/matcha.jpg" alt="Pia Chips Matcha"
+                 style="width:100%; height:200px; object-fit:cover;">
+          -->
+          <div class="produk-card__img" style="background: #E8F5E9;">🍵</div>
+          <div class="produk-card__body">
+            <div class="produk-card__varian" style="color: var(--matcha);">Matcha</div>
+            <div class="produk-card__nama">Pia Chips Matcha</div>
+            <div class="produk-card__desc">Aroma teh hijau Jepang yang khas dengan rasa unik yang disukai anak muda.</div>
+            <div class="produk-card__footer">
+              <div class="produk-card__harga">Rp 27.000 <span>/ pcs</span></div>
+              <a href="https://wa.me/6282234642689?text=Halo,%20saya%20mau%20order%20Pia%20Chips%20Matcha"
+                 class="produk-card__order" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ================== VARIAN 4 — COKLAT ================== -->
+        <div class="produk-card reveal">
+          <div class="produk-card__badge" style="background: var(--coklat-var);">Coklat</div>
+          <!--
+            FOTO PRODUK COKLAT:
+            <img src="assets/produk/coklat.jpg" alt="Pia Chips Coklat"
+                 style="width:100%; height:200px; object-fit:cover;">
+          -->
+          <div class="produk-card__img" style="background: #EFEBE9;">🍫</div>
+          <div class="produk-card__body">
+            <div class="produk-card__varian" style="color: var(--coklat-var);">Coklat</div>
+            <div class="produk-card__nama">Pia Chips Coklat</div>
+            <div class="produk-card__desc">Lelehan coklat premium dalam gigitan pia yang renyah dan lembut.</div>
+            <div class="produk-card__footer">
+              <div class="produk-card__harga">Rp 27.000 <span>/ pcs</span></div>
+              <a href="https://wa.me/6282234642689?text=Halo,%20saya%20mau%20order%20Pia%20Chips%20Coklat"
+                 class="produk-card__order" target="_blank">Order</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end produk-grid -->
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+    TESTIMONI SECTION
+  ================================================================ -->
+  <section class="section" id="testimoni">
+    <div class="section__header reveal">
+      <div class="section__eyebrow">Kata Mereka</div>
+      <h2 class="section__title">Pelanggan <span>Setia</span> Kami</h2>
+    </div>
+
+    <div class="testi-grid">
+      <!--
+        GANTI nama, lokasi, dan isi testimoni dengan yang asli
+        kalau sudah ada review dari pelanggan
+      -->
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Enak banget! Rasa originalnya khas, tidak terlalu manis. Sudah langganan tiap bulan."</div>
+        <div class="testi-author">Ibu Ratna</div>
+        <div class="testi-loc">Surabaya</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Varian matchanya favorit aku! Beli buat oleh-oleh, teman-teman pada suka semua."</div>
+        <div class="testi-author">Dinda Ayu</div>
+        <div class="testi-loc">Sidoarjo</div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-text">"Kemasan rapi, pengiriman cepat, dan rasanya tidak mengecewakan. Recommended!"</div>
+        <div class="testi-author">Pak Hendra</div>
+        <div class="testi-loc">Malang</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <!-- ================================================================
+    ORDER SECTION
+  ================================================================ -->
+  <section class="order-section" id="order">
+    <h2 class="order-section__title reveal">Mau Order Sekarang?</h2>
+    <p class="order-section__desc reveal">
+      Tersedia di WhatsApp, Shopee, dan Tokopedia.<br/>
+      Gratis ongkir minimal pembelian tertentu.
+    </p>
+
+    <div class="order-buttons reveal">
+      <!--
+        GANTI nomor WA dan link toko online berikut:
+        WA    : https://wa.me/62NOMOR
+        Shopee: https://shopee.co.id/namatoko
+        Tokped: https://tokopedia.com/namatoko
+      -->
+      <a href="https://wa.me/6282234642689" class="btn btn--wa" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/>
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.532 5.849L.057 23.428a.5.5 0 0 0 .515.572l5.725-1.502A11.935 11.935 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.812 9.812 0 0 1-5.006-1.37l-.359-.214-3.398.891.907-3.305-.234-.38A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/>
+        </svg>
+        Order via WhatsApp
+      </a>
+
+      <a href="https://shopee.co.id/namatoko" class="btn btn--shop" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M21.5 7h-1.6C19.6 4.2 17.1 2 14 2S8.4 4.2 8.1 7H6.5C5.1 7 4 8.1 4 9.5v9C4 19.9 5.1 21 6.5 21h15c1.4 0 2.5-1.1 2.5-2.5v-9C24 8.1 22.9 7 21.5 7zM14 4c2 0 3.6 1.3 4.1 3H9.9C10.4 5.3 12 4 14 4zm7.5 15h-15c-.3 0-.5-.2-.5-.5v-9c0-.3.2-.5.5-.5h15c.3 0 .5.2.5.5v9c0 .3-.2.5-.5.5z"/>
+        </svg>
+        Beli di Shopee
+      </a>
+
+      <a href="https://tokopedia.com/namatoko" class="btn btn--toko" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+        </svg>
+        Beli di Tokopedia
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+    FOOTER
+  ================================================================ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand">
+          <!--
+            LOGO FOOTER — ganti src sama seperti logo lainnya
+          -->
+          <img id="logo-footer" class="footer__logo" src="assets/logo.png" alt="Pia Chips"
+               onerror="this.style.display='none'"/>
+          <span class="footer__name">Pia Chips</span>
+        </div>
+        <!--
+          GANTI tagline dan deskripsi footer
+        -->
+        <div class="footer__tagline">Camilan Tradisional Renyah</div>
+        <p style="color:#5C3D1A; font-size:12px; margin-top:8px; max-width:220px; line-height:1.7;">
+          Dibuat dengan cinta, dikirim ke seluruh Indonesia.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Produk</h4>
+        <a href="#produk">Pia Chips Original</a>
+        <a href="#produk">Pia Chips Keju</a>
+        <a href="#produk">Pia Chips Matcha</a>
+        <a href="#produk">Pia Chips Coklat</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Kontak</h4>
+        <!--
+          GANTI nomor WA dan info kontak
+        -->
+        <a href="https://wa.me/6282234642689" target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/indoberkahusaha?igsh=MXV5emlkcXExdjJz" target="_blank">Instagram</a>
+        <a href="https://shopee.co.id/namatoko" target="_blank">Shopee</a>
+        <a href="https://tokopedia.com/namatoko" target="_blank">Tokopedia</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Lokasi</h4>
+        <!--
+          GANTI alamat
+        -->
+        <p>Sidoarjo, Jawa Timur</p>
+        <p>Indonesia</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <!--
+        GANTI tahun dan nama usaha
+      -->
+      <p>© 2026 Pia Chips — All rights reserved</p>
+    </div>
+  </footer>
+
+
+  <!-- ================================================================
+    JAVASCRIPT
+  ================================================================ -->
+  <script>
+    /* --- Hamburger menu mobile --- */
+    function toggleNav() {
+      var nav = document.getElementById('mobile-nav');
+      nav.classList.toggle('open');
+    }
+    function closeNav() {
+      document.getElementById('mobile-nav').classList.remove('open');
+    }
+    /* Tutup mobile nav kalau klik di luar */
+    document.addEventListener('click', function(e) {
+      var nav = document.getElementById('mobile-nav');
+      var hamburger = document.getElementById('hamburger');
+      if (!nav.contains(e.target) && !hamburger.contains(e.target)) {
+        nav.classList.remove('open');
+      }
+    });
+
+    /* --- Scroll reveal animation --- */
+    var reveals = document.querySelectorAll('.reveal');
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          /* Stagger untuk card yang berjejeran */
+          var siblings = entry.target.parentElement.querySelectorAll('.reveal');
+          siblings.forEach(function(el, i) {
+            el.style.transitionDelay = (i * 0.08) + 's';
+          });
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(function(el) { observer.observe(el); });
+
+    /* --- Smooth scroll untuk link navbar --- */
+    document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
